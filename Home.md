@@ -1,10 +1,10 @@
-homer
-corrigir bug do max and min
+* homer
+* corrigir bug do max and min
 
-fundo
-preparar alguns cenarios
-setar medidas
+* fundo
+* preparar alguns cenarios
+* setar medidas
 
 
 
-tutorial
+* tutorial
